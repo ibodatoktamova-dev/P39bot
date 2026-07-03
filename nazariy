@@ -1,0 +1,22 @@
+Docker
+
+Docker mikroservis qurish uchun ishlatiladi, projekt qilayotganda hamma servislarni bittada run qilish uchun, tizimlarni tez oson ishlatish uchun ishlatiladi
+Dockerning desktop va engine varianti bor
+Dockerda image, container va volume bor, image orqali xohlagancha container qursa bo'ladi, volume da containerdagi datalar saqlanadi
+Image bu biror proyektning rasmi(ko'rinishi), container uning maketi(obyekti)
+
+Docker -> yuklanadigan va yaratilinadigan servicelarni qulay boshqarish uchun
+
+docker image ls/Docker images  ->  bizda bor bo'lgan image lar ro'yhatini ko'rsatadi
+docker image rm [IMAGE_ID, (yoki) IMAGE_NAME]  ->  container ni delete qilish
+docker pull image_name:tag  ->  docker-hub site dan mavjud bo'lgan image larni yuklab oladi
+docker run --name pg -e POSTGRES_PASSWORD=1234 -p 5432:5432 -d postgres:alpine =
+doker run --name con_name -e POSTGRES_PASSWORD=mypassword port -d image_name:tag  ->
+docker image dan container quradi va run qiladi
+docker ps  ->  bizda ishlab turgan ya'ni run bo'lib turgan container lar listini ko'rsatadi
+docker ps -a  ->  bizda hamma container lar listini ko'rsatadi
+docker start [CON_ID, CON_NAME]  ->  container ni ishlatib beradi
+docker stop [CON_ID, CON_NAME]  ->  container ni to'xtatib beradi
+docker rm [CON_ID, CON_NAME]  ->  stop bo'lgan container ni o'chiradi
+
+
